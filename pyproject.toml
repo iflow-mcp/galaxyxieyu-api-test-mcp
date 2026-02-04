@@ -1,5 +1,5 @@
 [project]
-name = "api-auto-test"
+name = "iflow-mcp_galaxyxieyu_api-auto-test"
 version = "0.1.0"
 description = "API Auto Test Framework with MCP Server"
 requires-python = ">=3.10"
@@ -34,7 +34,7 @@ dependencies = [
 ]
 
 [project.scripts]
-api-auto-test-mcp = "atf.mcp_server:main"
+iflow-mcp-galaxyxieyu-api-auto-test = "atf.mcp_server:main"
 
 [build-system]
 requires = ["hatchling"]
